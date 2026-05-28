@@ -1,0 +1,31 @@
+   
+h1{ 
+ color: black;
+ text-align: justify;
+background-color: black;
+font-family: 'Courier New', Courier, monospace;
+
+
+
+}
+
+
+p{
+    color:black;
+text-align: center;
+font: optional;
+font-size: larger;
+}
+ 
+ol{
+    color:black;
+    text-emphasis: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+ul{
+    color:black; 
+    text-align: center;
+    font: 100;
+    font-size: larger;
+}
